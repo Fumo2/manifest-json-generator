@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ja">
+
+<head>
+  <meta charset="utf-8">
+  <title>（no.name）officialsate</title>
+  <link href="index.css" rel="stylesheet">
+  <script type="module" src="manifest_json.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+  <header>
+    <nav>
+      <ul class="global-nav">
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="addons.html">アドオン一覧</a></li>
+        <li><a href="siteMap.html">サイトマップ</a></li>
+        <li class="hidden_on_small"><a href="article.html">記事</a></li>
+        <li class="hidden_on_small"><a href="owner.html">作者</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <div class="block top_block" onclick="window.location.href='index.html';">
+      <img class="icon" src="icon.png">
+      <h2 class="site_name">ふもふもチルノのサイト</h2>
+    </div>
+    <div class="block">
+      <h1>manifest.json作成ページ</h1>
+      <div class="columns">
+        <div class="column">
+          <p>リソースパックのmanifest.jsonを作成できます。</p>
+        </div>
+      </div>
+    </div>
+    <!-- フォーマットjsonの作成 -->
+    <div class="block">
+      <h3>パックの設定</h3>
+      <div class="columns">
+        <div class="column">
+          <h4>パックのタイトル</h4>
+          <input type="text" class="form_small form" id="input_format_name">
+          <h4>パックの説明文</h4>
+          <textarea class="form_large form" id="input_format_description"></textarea>
+          <h4>パックのバージョン</h4>
+          <div class="version" id="addon_v">
+            <input class="form" placeholder="1" type="number">
+            <input class="form" placeholder="0" type="number">
+            <input class="form" placeholder="0" type="number">
+          </div>
+          <h4>最低動作可能バージョン</h4>
+          <div class="version" id="engine_v">
+            <input class="form" placeholder="1" type="number">
+            <input class="form" placeholder="21" type="number">
+            <input class="form" placeholder="0" type="number">
+          </div>
+          <h4>モジュールのバージョン</h4>
+          <div class="version" id="module_v">
+            <input class="form" placeholder="1" type="number">
+            <input class="form" placeholder="0" type="number">
+            <input class="form" placeholder="0" type="number">
+          </div>
+        </div>
+        <div class="column">
+          <h4>パックのUUID</h4>
+          <p class="form_small form" id="uuid1">a</p>
+          <h4>パックのモジュールのUUID</h4>
+          <p class="form_small form" id="uuid2">a</p>
+          <button id="ganerate_uuid" class="ganerate_button">再生成</button>
+          <h4>パックのタイプ</h4>
+          <select id="pack_type" class="form form_small">
+            <option class="form" value="resources" selected>リソースパック</option>
+            <option class="form" value="data">ビヘイビアーパック</option>
+          </select>
+        </div>
+      </div>
+    </div>
+    <div class="block">
+      <h3>jsonのプレビュー</h3>
+      <div class="columns">
+        <div class="column">
+          <pre><code id="formatR_preview"></code></pre>
+        </div>
+      </div>
+    </div>
+    <div class="block">
+      <h3>ダウンロード</h3>
+      <div class="columns">
+        <div class="column">
+          <p>
+            左のダウンロードボタンを押すと、ファイルがダウンロードされます。
+          </p>
+          <p>
+            ダウンロードしたファイルはそのまま利用できます。
+          </p>
+        </div>
+        <div class="column">
+          <h4>ダウンロードリンク</h4>
+          <button class="download_button" id="download_json">manifest.jsonをダウンロード</button>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <small>©2024 fumofumocirno(skypoliceoffice)</small>
+    <small><a href="https://www.youtube.com/@skypoliceofficer">youtube</a></small>
+  </footer>
+</body>
+
+</html>
